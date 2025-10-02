@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Student Registration Form</h1>
+    <form action="submit.php" method="post" enctype="multipart/form-data" class="form">
+      <label>Full Name
+        <input type="text" name="name" required maxlength="150">
+      </label>
+
+      <label>Father's Name
+        <input type="text" name="father_name" required maxlength="150">
+      </label>
+
+      <label>Village
+        <input type="text" name="village" required maxlength="150">
+      </label>
+
+      <label>Phone
+        <input type="tel" name="phone" required pattern="[0-9]{10}" placeholder="10 digit">
+      </label>
+
+      <label>Class
+        <select name="class" required>
+          <option value="">Select class</option>
+          <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+          <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
+        </select>
+      </label>
+
+      <label>Gender
+        <select name="gender" required>
+          <option value="">Select gender</option>
+          <option>Male</option><option>Female</option><option>Other</option>
+        </select>
+      </label>
+
+      <label>Date of Birth
+        <input type="date" name="dob" required>
+      </label>
+
+      <label>Passport Photo (jpg/png, max 2MB)
+        <input type="file" name="photo" accept="image/*" required>
+      </label>
+
+      <label>Aadhaar (PDF or image, max 4MB)
+        <input type="file" name="aadhar" accept=".pdf,image/*" required>
+      </label>
+
+      <div class="actions">
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
